@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nikhilesh Reddy | AI/ML Engineer, GenAI &amp; LLM Systems</title>
+<meta name="claude:search" content="A personal portfolio website for an AI/ML engineer, set like a dark illustrated atlas: serif display type, ivory text, and colour used only for data. The hero is a live map of glowing points, one per passage of his résumé and project write-ups, placed by a t-SNE projection; visitors ask a question and watch it retrieve cited passages. Includes work history, interactive case studies of open-source LLM evaluation tools, a skills pipeline and contact details. Also known as a developer portfolio, resume site or personal homepage.">
+<meta name="description" content="AI/ML engineer with 4+ years building RAG, LLM agents, NLP and MLOps for banking, healthcare and consulting. Currently an AI Engineer at Bank of America.">
+<meta name="author" content="Nikhilesh Reddy">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://nikhilesh190919.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Nikhilesh Reddy, AI/ML Engineer">
+<meta property="og:description" content="RAG, LLM agents and the evaluation that proves they hold up. 4+ years at Bank of America, Optum and Deloitte. Ask the map of his career a question.">
+<meta property="og:url" content="https://nikhilesh190919.github.io/">
+<meta property="og:image" content="https://nikhilesh190919.github.io/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="artifact-thumbnail" href="assets/img/og.jpg">
+<link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Nikhilesh Reddy","alternateName":"Nikhilesh Reddy Cheruku","jobTitle":"AI/ML Engineer","worksFor":{"@type":"Organization","name":"Bank of America"},"url":"https://nikhilesh190919.github.io/","email":"mailto:nikhileshcheruku3@gmail.com","sameAs":["https://www.linkedin.com/in/nikhileshreddycheruku","https://github.com/Nikhilesh190919"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Indiana Wesleyan University"},{"@type":"CollegeOrUniversity","name":"R.M.K. College of Engineering and Technology"}],"knowsAbout":["Generative AI","Large language models","Retrieval-augmented generation","LLM agents","LLM evaluation","NLP","MLOps","PyTorch","LangChain","LangGraph","AWS SageMaker","Kubernetes"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="hdr">
+  <a class="brand" href="#top">Nikhilesh Reddy</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#experience">Experience</a>
+    <a href="#work">Work</a>
+    <a href="#stack">Stack</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn sm" href="assets/files/nikhilesh-reddy-resume.pdf" target="_blank" rel="noopener">Résumé
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg></a>
+</header>
+
+<main id="main">
+
+<!-- ================= HERO: the map ================= -->
+<section class="hero" id="top" aria-labelledby="who">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-grid">
+
+    <div class="id">
+      <div class="status">
+        <img src="assets/img/nikhilesh-reddy.jpg" width="640" height="800" alt="Portrait of Nikhilesh Reddy">
+        <span>Open to AI/ML engineering roles</span>
+      </div>
+      <h1 id="who">Nikhilesh<br>Reddy</h1>
+      <p class="role">AI/ML Engineer <span>Generative AI / LLM systems / Applied ML</span></p>
+      <p class="lede">I build RAG, agent and LLM evaluation systems for a regulated bank, and take models from prototype to monitored production.</p>
+      <div class="at" aria-label="Employers">
+        <span class="at-l">4+ years at</span>
+        <span class="lg">Bank of America</span>
+        <span class="lg"><img src="assets/img/logos/optum.svg" alt="Optum" height="17"></span>
+        <span class="lg"><img src="assets/img/logos/deloitte.svg" alt="Deloitte" height="17"></span>
+      </div>
+    </div>
+
+    <div class="ask" id="ask">
+      <p class="eyebrow">Ask my career a question</p>
+      <form class="askbar" id="askform" role="search">
+        <label for="q" class="vh">Your question</label>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="How does he evaluate a RAG system?" enterkeyhint="search">
+        <button class="btn" type="submit">Ask</button>
+      </form>
+      <div class="chips" id="presets" aria-label="Example questions"></div>
+    </div>
+
+    <div class="map" id="map">
+      <canvas id="cv" role="img" aria-label="A map of 70 passages from Nikhilesh's résumé and project write-ups. Passages about similar things sit close together. Asking a question lights up the passages it retrieves."></canvas>
+      <div class="legend" aria-hidden="true">
+        <span><i class="k0"></i>Work experience</span>
+        <span><i class="k1"></i>Open-source projects</span>
+        <span><i class="k2"></i>Profile and skills</span>
+      </div>
+      <p class="mapnote"><b>Fig. 1</b> Each dot is one passage of my résumé or a project write-up, placed by a t-SNE projection of its TF-IDF vector. Close together means similar wording. Hover a dot to read it.</p>
+      <div class="tt" id="tt" role="tooltip"></div>
+    </div>
+
+    <div class="ans" aria-live="polite">
+      <div class="ans-h" id="ahead"></div>
+      <div class="cards" id="abody"></div>
+      <p class="ans-f">BM25 with synonym expansion, running in your browser. Extractive: every word above is a stored passage. Nothing is generated.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NUMBERS ================= -->
+<section class="nums" aria-label="At a glance">
+  <div class="wrap">
+    <div class="num"><strong><span data-count="4" data-suffix="+">4+</span></strong><span>years building production AI and ML systems</span></div>
+    <div class="num"><strong><span data-count="3">3</span></strong><span>sectors: financial services, healthcare, consulting</span></div>
+    <div class="num"><strong><span data-count="10">10</span></strong><span>open-source tools, each scored against a baseline</span></div>
+    <div class="num"><strong><span data-count="870">870</span></strong><span>automated tests across those ten repositories</span></div>
+    <div class="num"><strong><span data-count="32830" data-sep="1">32,830</span></strong><span>lines of Python in them, every benchmark seeded</span></div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section class="band" id="experience" aria-labelledby="exph">
+  <div class="wrap">
+    <div class="shead" data-r>
+      <p class="eyebrow">Experience</p>
+      <h2 id="exph">Production AI where mistakes are expensive.</h2>
+      <p class="sub">A regulated bank, clinical text and consulting clients. Four years of systems that had to be measured, monitored and explained before they shipped.</p>
+    </div>
+
+    <div class="jobs">
+      <article class="job" id="x-boa" data-r>
+        <div class="job-meta">
+          <span class="idx">01</span>
+          <div class="jlogo"><span>Bank of America</span></div>
+          <h3>AI Engineer</h3>
+          <p class="when">May 2025 – Present</p>
+          <p class="sector">Banking · RAG, agents, LLM evaluation</p>
+        </div>
+        <div class="job-body">
+          <p class="jhead">RAG, agents and LLM evaluation for a regulated bank.</p>
+          <ul>
+            <li>Designed RAG pipelines for internal banking knowledge, covering document ingestion, chunking, embeddings, vector indexing, metadata-aware retrieval, and reranking, making answers more relevant and better grounded in sources.</li>
+            <li>Developed LangChain and LangGraph agents with stateful orchestration, tool calling, structured outputs, and internal API integrations that automate multi-step business processes and information retrieval.</li>
+            <li>Created an LLM evaluation suite for retrieval relevance, answer correctness, faithfulness, hallucination rate, and latency, and used it to tune prompts, context, caching, and model choice for cost and quality.</li>
+            <li>Built inference microservices with Python, FastAPI, AWS SageMaker, Docker, and Kubernetes, with asynchronous request handling, workload isolation, and automated CI/CD deployment.</li>
+            <li>Wrote Airflow, PySpark, and SQL pipelines with automated data validation, and set up model monitoring, drift detection, structured logging, PII handling, and alerting for regulated banking.</li>
+          </ul>
+          <div class="tags"><span>RAG</span><span>LangChain</span><span>LangGraph</span><span>LLM evaluation</span><span>AWS SageMaker</span><span>FastAPI</span><span>Kubernetes</span><span>Airflow</span><span>PySpark</span></div>
+        </div>
+      </article>
+
+      <article class="job" id="x-optum" data-r>
+        <div class="job-meta">
+          <span class="idx">02</span>
+          <div class="jlogo"><img src="assets/img/logos/optum.svg" alt="Optum" height="24"></div>
+          <h3>Machine Learning Engineer</h3>
+          <p class="when">Jul 2022 – Aug 2024</p>
+          <p class="sector">Healthcare · Clinical NLP</p>
+        </div>
+        <div class="job-body">
+          <p class="jhead">Clinical NLP, from fine-tuning to monitored inference.</p>
+          <ul>
+            <li>Built BERT-based NLP models with Hugging Face and PyTorch for clinical text classification and information extraction.</li>
+            <li>Fine-tuned pretrained language models on healthcare data, covering tokenization, hyperparameter tuning, and evaluation.</li>
+            <li>Wrote Spark, Airflow, and SQL pipelines that turn structured and unstructured healthcare data into reproducible training datasets, with experiment tracking, model versioning, and automated training in Azure ML and MLflow.</li>
+            <li>Deployed low-latency inference services with FastAPI, Flask, Docker, and Azure ML, and sped up GPU training and inference with mixed precision, batch-size tuning, and faster data loading.</li>
+            <li>Monitored production models for precision, recall, F1, data quality, and prediction drift, and ran A/B tests against baselines to decide which model variants to deploy.</li>
+          </ul>
+          <div class="tags"><span>BERT</span><span>PyTorch</span><span>Hugging Face</span><span>Fine-tuning</span><span>Azure ML</span><span>MLflow</span><span>Spark</span><span>A/B testing</span></div>
+        </div>
+      </article>
+
+      <article class="job" id="x-deloitte" data-r>
+        <div class="job-meta">
+          <span class="idx">03</span>
+          <div class="jlogo"><img src="assets/img/logos/deloitte.svg" alt="Deloitte" height="24"></div>
+          <h3>AI Engineer</h3>
+          <p class="when">Sep 2021 – Jun 2022</p>
+          <p class="sector">Consulting · Predictive ML and NLP</p>
+        </div>
+        <div class="job-body">
+          <p class="jhead">Predictive models and NLP pipelines, shipped as containerized services.</p>
+          <ul>
+            <li>Built predictive analytics and classification models with Python, Scikit-learn, TensorFlow, and PyTorch, from preprocessing and feature engineering through validation.</li>
+            <li>Designed NLP pipelines using pretrained transformers and classical ML to classify documents and extract information.</li>
+            <li>Ran reproducible Spark, SQL, and Python training workflows with GPU acceleration and hyperparameter tuning.</li>
+            <li>Packaged models as containerized REST services and automated their validation and deployment with Docker, Kubernetes, ArgoCD, and CI/CD.</li>
+          </ul>
+          <div class="tags"><span>Scikit-learn</span><span>TensorFlow</span><span>PyTorch</span><span>Transformers</span><span>Spark</span><span>Docker</span><span>ArgoCD</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORK ================= -->
+<section class="band work" id="work" aria-labelledby="workh">
+  <div class="wrap">
+    <div class="shead" data-r>
+      <p class="eyebrow">Open-source work</p>
+      <h2 id="workh">Ten tools. Each built around one way AI fails in production.</h2>
+      <p class="sub">Each ships with tests, CI and a seeded benchmark, so every number below can be reproduced from its repository. Try the first four here.</p>
+    </div>
+    <div class="rules" data-r>
+      <div><b>Measure against the naive way</b><p>Each tool is scored against the approach a team would ship first, so the gain is visible.</p></div>
+      <div><b>No source, no answer</b><p>Findings are pinned to verbatim text. A quote that cannot be located counts as nothing.</p></div>
+      <div><b>Gates fail the build</b><p>Thresholds run in CI and exit non-zero, so a biased judge cannot ship quietly.</p></div>
+    </div>
+
+    <!-- judgeaudit -->
+    <article class="case" id="p-judgeaudit" data-r>
+      <div class="case-t">
+        <p class="kind">LLM evaluation</p>
+        <h3><a href="https://github.com/Nikhilesh190919/judgeaudit" target="_blank" rel="noopener">judgeaudit</a></h3>
+        <p class="claim">A biased judge hands a 59% win to a version that is only longer. Equalise the lengths and the win disappears.</p>
+        <p class="prob">Teams choose between model versions by LLM-judge win rate, but judges favour the answer shown first and the longer one. judgeaudit audits the judge before its verdict decides a release.</p>
+        <table class="gates">
+          <thead><tr><th>Gate on the biased judge</th><th class="n">Estimate</th><th>Result</th></tr></thead>
+          <tbody>
+            <tr><td>Position bias</td><td class="n">+0.717</td><td><span class="vd bad">✕ Fail</span></td></tr>
+            <tr><td>Length bias</td><td class="n">+1.187</td><td><span class="vd bad">✕ Fail</span></td></tr>
+            <tr><td>Agreement with humans (κ)</td><td class="n">0.602</td><td><span class="vd ok">✓ Pass</span></td></tr>
+          </tbody>
+        </table>
+        <p class="caveat">Synthetic data with planted biases of known size (position 0.6, length 1.2), both recovered inside their 95% intervals. 600 question pairs, 300 padded pairs.</p>
+        <p class="stk">Python · logistic regression · Cohen's κ · bootstrap CIs · OpenAI-compatible judges · 71 tests</p>
+        <a class="more" href="https://github.com/Nikhilesh190919/judgeaudit" target="_blank" rel="noopener">Source and method <span>→</span></a>
+      </div>
+      <div class="case-v">
+        <div class="demo jg" id="jg">
+          <div class="demo-h"><span><b>Fig. 2</b> Release decision, v2 against v1</span><span class="live">flip the switch</span></div>
+          <div class="seg" role="group" aria-label="Scenario">
+            <button type="button" data-sc="a" aria-pressed="true">v2 is only longer</button>
+            <button type="button" data-sc="b" aria-pressed="false">v2 is really better</button>
+          </div>
+          <div class="jg-read">
+            <div><strong id="jgv">0.593</strong><span id="jgci">95% CI 0.558 to 0.626</span></div>
+            <p id="jgl">v2 win rate, as the judge reports it</p>
+          </div>
+          <div class="jg-track" aria-hidden="true">
+            <i class="half"></i><span class="halfl">0.50 · coin flip</span>
+            <i class="ci" id="jgbar"></i><i class="dot" id="jgdot"></i>
+            <span class="tk" style="left:0">0.40</span><span class="tk" style="left:25%">0.50</span><span class="tk" style="left:50%">0.60</span><span class="tk" style="left:75%">0.70</span><span class="tk" style="left:100%">0.80</span>
+          </div>
+          <div class="jg-out" id="jgout"></div>
+          <button class="switch" type="button" id="jgsw" role="switch" aria-checked="false"><i></i><span>Equalise answer lengths</span></button>
+        </div>
+      </div>
+    </article>
+
+    <!-- clauseanchor -->
+    <article class="case flip" id="p-clauseanchor" data-r>
+      <div class="case-t">
+        <p class="kind">Legal AI · grounding</p>
+        <h3><a href="https://github.com/Nikhilesh190919/clauseanchor" target="_blank" rel="noopener">clauseanchor</a></h3>
+        <p class="claim">Every planted fault caught, including 40 of 40 paraphrased quotes that a trust-the-model reviewer accepts.</p>
+        <p class="prob">LLM contract reviewers quote language that is not in the contract, state values their own quote contradicts, and miss "notwithstanding" overrides. clauseanchor only accepts a finding it can pin to a verbatim span.</p>
+        <div class="pair">
+          <div><strong>1.000</strong><span>RED recall and precision, against 0.935 recall for the trust-model baseline</span></div>
+          <div><strong>85 of 85</strong><span>planted faults caught: 40 paraphrased quotes, 20 contradicted values, 15 wrong-section quotes, 10 missed carve-outs</span></div>
+        </div>
+        <p class="caveat">120 synthetic MSAs and DPAs, 960 issue labels, deterministic stand-in model. An OpenAI-compatible adapter is included for real models.</p>
+        <p class="stk">Python · BM25 retrieval · character-offset anchoring · YAML playbooks · 122 tests</p>
+        <a class="more" href="https://github.com/Nikhilesh190919/clauseanchor" target="_blank" rel="noopener">Source and method <span>→</span></a>
+      </div>
+      <div class="case-v">
+        <div class="demo ca" id="ca" data-step="1">
+          <div class="demo-h"><span><b>Fig. 3</b> One finding, step by step: the liability cap</span><span class="live">click a step</span></div>
+          <div class="doc">
+            <p class="cl c76"><b>7.6</b><span><mark>Notwithstanding Section 9.1, the liability of Supplier under this Agreement shall in no event exceed 4 months of fees paid</mark></span><code>[3916:4038]</code></p>
+            <p class="gap" aria-hidden="true">⋮</p>
+            <p class="cl c91"><b>9.1</b><span><mark>Subject to Section 7.6, in no event shall Supplier's cumulative liability exceed the amounts paid by Customer in the thirty-six (36) months immediately preceding the claim</mark></span><code>[4687:4858]</code></p>
+          </div>
+          <ol class="steps">
+            <li><button type="button" data-st="1"><b>1</b>Model quotes §9.1</button></li>
+            <li><button type="button" data-st="2"><b>2</b>Anchor the quote</button></li>
+            <li><button type="button" data-st="3"><b>3</b>Scan for overrides</button></li>
+            <li><button type="button" data-st="4"><b>4</b>Verdict</button></li>
+          </ol>
+          <p class="ca-say" id="casay"></p>
+        </div>
+      </div>
+    </article>
+
+    <!-- chartfaith -->
+    <article class="case" id="p-chartfaith" data-r>
+      <div class="case-t">
+        <p class="kind">Healthcare AI · hallucination detection</p>
+        <h3><a href="https://github.com/Nikhilesh190919/chartfaith" target="_blank" rel="noopener">chartfaith</a></h3>
+        <p class="claim">Similarity checks miss most dose, laterality and date errors. Comparing typed slots catches them.</p>
+        <p class="prob">LLM-drafted discharge summaries read fluently while saying "right knee" when the chart says left. chartfaith checks each claim against the encounter notes and names the slot and the sentence that disagree.</p>
+        <div class="cf-ex" aria-label="One flagged claim">
+          <div><span class="lab">Drafted summary · claim c03</span><p>Underwent <u class="bad">right</u> total knee arthroplasty on September 21, 2025.</p></div>
+          <div><span class="lab">Encounter notes · sentence s09</span><p>Exam: <u class="ok">left</u> knee tenderness and swelling.</p></div>
+          <p class="cf-v"><span class="vd bad">✕ CONTRADICTED(laterality)</span> knee: claim says right, notes say left</p>
+        </div>
+        <p class="caveat">Test split of 60 synthetic encounters. Generator and verifier share a vocabulary, so 1.000 is a ceiling. On hand-written held-out wording it flags 21 of 23 errors (0.913) with 0 false alarms on 20 correct claims.</p>
+        <p class="stk">Python · BM25 alignment · NegEx-style negation · unit normalisation · Wilson intervals · 116 tests</p>
+        <a class="more" href="https://github.com/Nikhilesh190919/chartfaith" target="_blank" rel="noopener">Source and method <span>→</span></a>
+      </div>
+      <div class="case-v">
+        <div class="demo">
+          <div class="demo-h"><span><b>Fig. 4</b> Recall by planted error type</span><span class="key"><i class="m"></i>chartfaith <i class="b"></i>similarity baseline</span></div>
+          <div class="bars" id="cfbars"></div>
+          <details class="tv"><summary>View as table</summary><div id="cftable"></div></details>
+        </div>
+      </div>
+    </article>
+
+    <!-- stalefact -->
+    <article class="case flip" id="p-stalefact" data-r>
+      <div class="case-t">
+        <p class="kind">LLM memory · agents</p>
+        <h3><a href="https://github.com/Nikhilesh190919/stalefact" target="_blank" rel="noopener">stalefact</a></h3>
+        <p class="claim">A structured fact ledger keeps 96% of facts in 107 tokens. A rolling summary needs 1,024 to match it.</p>
+        <p class="prob">A claims assistant that compresses weeks of calls into a rolling summary drops details and keeps stale values, like a payout account the claimant already changed. stalefact benchmarks four memory strategies at four token budgets.</p>
+        <div class="trace" aria-label="Claim C0055: answers about the payout account after each call, at a 256-token budget">
+          <p class="lab">Claim C0055 · "Which payout account?" after each call · the claimant changes it in call 4</p>
+          <div class="tr-grid" id="trace"></div>
+        </div>
+        <p class="caveat">120 synthetic conversations, 15,689 turns, bootstrap intervals over conversations. At 256 tokens the summary is stale on 35.4% of changed facts against 3.8% for the ledger; across 8 seeds the summary averages 28.8%.</p>
+        <p class="stk">Python · token budgeting · bootstrap CIs · pydantic · httpx LLM adapter · 121 tests</p>
+        <a class="more" href="https://github.com/Nikhilesh190919/stalefact" target="_blank" rel="noopener">Source and method <span>→</span></a>
+      </div>
+      <div class="case-v">
+        <div class="demo">
+          <div class="demo-h"><span><b>Fig. 5</b> Facts retained, by memory budget</span><span class="live">hover for values</span></div>
+          <div class="lc" id="lc"></div>
+          <details class="tv"><summary>View as table</summary><div id="lctable"></div></details>
+        </div>
+      </div>
+    </article>
+
+    <!-- six data tools -->
+    <div class="bento-h" data-r><h3>Six more, for the data underneath the models</h3><p>Pipelines, reconciliation and table maintenance, tested by injecting the failures they claim to survive.</p></div>
+    <div class="bento">
+      <article class="tile" id="p-alertweave" data-r>
+        <p class="kind">Security analytics</p>
+        <h4><a href="https://github.com/Nikhilesh190919/alertweave" target="_blank" rel="noopener">alertweave</a></h4>
+        <p class="big"><strong>0.990</strong><span>B-cubed F1 on held-out days</span></p>
+        <p>Groups SOC alerts into incidents by how rare their shared entities are, so a domain controller no longer merges everything into one ticket. Naive entity matching scores 0.089.</p>
+        <p class="stk">NumPy · union-find · rarity weighting · 60 tests</p>
+      </article>
+      <article class="tile" id="p-killpoint" data-r>
+        <p class="kind">Stream processing</p>
+        <h4><a href="https://github.com/Nikhilesh190919/killpoint" target="_blank" rel="noopener">killpoint</a></h4>
+        <p class="big"><strong>+0 Wh</strong><span>off the oracle after 48 crashes</span></p>
+        <p>Bills EV-charging meter readings exactly once while a fault injector crashes the processor at six kill points. At-least-once over-bills 52,590 Wh on the same plan.</p>
+        <p class="stk">Polars · SQLite log · event-time windows · 99 tests</p>
+      </article>
+      <article class="tile" id="p-rerunsafe" data-r>
+        <p class="kind">Data engineering</p>
+        <h4><a href="https://github.com/Nikhilesh190919/rerunsafe" target="_blank" rel="noopener">rerunsafe</a></h4>
+        <p class="big"><strong>0</strong><span>atomicity violations in 6,963 injected failures</span></p>
+        <p>Loads late-arriving ad postbacks with atomic partition swaps and a lookback window, checked by a chaos harness over 50 schedules.</p>
+        <p class="stk">Dagster · DuckDB · Parquet · 65 tests</p>
+      </article>
+      <article class="tile" id="p-hashbisect" data-r>
+        <p class="kind">Data reconciliation</p>
+        <h4><a href="https://github.com/Nikhilesh190919/hashbisect" target="_blank" rel="noopener">hashbisect</a></h4>
+        <p class="big"><strong>2.1%</strong><span>of rows fetched to find all 22 differences</span></p>
+        <p>Proves a table replicated unchanged between SQLite and DuckDB by bisecting hash sums, fetching only the segments that differ. A full compare reads 100%.</p>
+        <p class="stk">sqlglot · SQLite · DuckDB · 64 tests</p>
+      </article>
+      <article class="tile" id="p-prunewise" data-r>
+        <p class="kind">Lakehouse performance</p>
+        <h4><a href="https://github.com/Nikhilesh190919/prunewise" target="_blank" rel="noopener">prunewise</a></h4>
+        <p class="big"><strong>0.50×</strong><span>the read cost of the date-partitioned baseline</span></p>
+        <p>Ranks Parquet partitioning, sort keys and row-group sizes from a query log, then verifies pruning row by row: 171.5 MiB a day instead of 247.0, with 0 soundness violations.</p>
+        <p class="stk">sqlglot · pyarrow · DuckDB · 55 tests</p>
+      </article>
+      <article class="tile" id="p-icetidy" data-r>
+        <p class="kind">Table maintenance</p>
+        <h4><a href="https://github.com/Nikhilesh190919/icetidy" target="_blank" rel="noopener">icetidy</a></h4>
+        <p class="big"><strong>603 → 4</strong><span>snapshots, every checksum verified</span></p>
+        <p>Compacts a streaming Iceberg table under a byte budget, expires snapshots and sweeps orphans. Metadata falls from 437.3 KiB to 6.2 KiB and the audit tag survives.</p>
+        <p class="stk">PyIceberg · pyarrow · DuckDB · 97 tests</p>
+      </article>
+    </div>
+    <div class="repro" data-r><p>All benchmark data is synthetic and seeded. Each repository's README carries the full results, the caveats and the commands that reproduce them.</p><a class="btn ghost" href="https://github.com/Nikhilesh190919?tab=repositories" target="_blank" rel="noopener">All repositories on GitHub <span>→</span></a></div>
+  </div>
+</section>
+
+<!-- ================= STACK ================= -->
+<section class="band" id="stack" aria-labelledby="stackh">
+  <div class="wrap">
+    <div class="shead" data-r>
+      <p class="eyebrow">Stack</p>
+      <h2 id="stackh">From raw documents to a monitored endpoint.</h2>
+      <p class="sub">The tools I use at each stage of an LLM system, in the order a request meets them.</p>
+    </div>
+    <div class="pipe" data-r>
+      <div class="rail" aria-hidden="true"><i></i></div>
+      <div class="stage"><span class="n">01</span><h3>Data and backend</h3><p>Validated pipelines and services that feed training, evaluation and inference.</p><div class="tags"><span>Python</span><span>SQL</span><span>PySpark</span><span>Databricks</span><span>FastAPI</span><span>Flask</span><span>REST APIs</span><span>Microservices</span></div></div>
+      <div class="stage"><span class="n">02</span><h3>Retrieval and RAG</h3><p>Search that finds the right context, then reranks it.</p><div class="tags"><span>Hybrid search</span><span>Semantic search</span><span>Embeddings</span><span>Reranking</span><span>FAISS</span><span>Pinecone</span><span>ChromaDB</span></div></div>
+      <div class="stage"><span class="n">03</span><h3>Generative AI and LLMs</h3><p>Agents with typed outputs, real tools and measured answers.</p><div class="tags"><span>GPT</span><span>Claude</span><span>Gemini</span><span>Llama</span><span>AWS Bedrock</span><span>LangChain</span><span>LangGraph</span><span>AI agents</span><span>Tool calling</span><span>MCP</span><span>Structured outputs</span><span>Prompt engineering</span><span>LLM evaluation</span></div></div>
+      <div class="stage"><span class="n">04</span><h3>Machine learning and NLP</h3><p>Training and fine-tuning when a prompt is not enough.</p><div class="tags"><span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span><span>XGBoost</span><span>Hugging Face Transformers</span><span>BERT</span><span>LoRA</span><span>PEFT</span><span>Mixed-precision training</span></div></div>
+      <div class="stage"><span class="n">05</span><h3>Cloud and MLOps</h3><p>Deployed, versioned and watched after release.</p><div class="tags"><span>AWS SageMaker</span><span>S3</span><span>EKS</span><span>Azure ML</span><span>AKS</span><span>Docker</span><span>Kubernetes</span><span>MLflow</span><span>Airflow</span><span>GitHub Actions</span><span>ArgoCD</span><span>Model monitoring</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="band about" id="about" aria-labelledby="abh">
+  <div class="wrap">
+    <div class="portrait" data-r><img src="assets/img/nikhilesh-reddy.jpg" width="640" height="800" alt="Nikhilesh Reddy" loading="lazy"></div>
+    <div class="about-t" data-r>
+      <p class="eyebrow">About</p>
+      <h2 id="abh">Prototype to production, with the evidence attached.</h2>
+      <p class="bio">AI/ML Engineer with 4+ years of experience building production AI and machine learning systems in financial services, healthcare, and consulting. I work across transformer-based NLP, Generative AI, Retrieval-Augmented Generation and LLM agents, and take models from prototype to monitored production on AWS and Azure.</p>
+      <p class="bio">Right now I build RAG, agent and LLM evaluation systems for a regulated banking environment.</p>
+      <div class="edu">
+        <div><span class="when">Aug 2024 – Dec 2025</span><b>Master's in Artificial Intelligence with Data Analytics</b><span>Indiana Wesleyan University</span></div>
+        <div><span class="when">Aug 2017 – Aug 2021</span><b>Bachelor's in Electrical and Electronics Engineering</b><span>R.M.K. College of Engineering and Technology</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact" aria-labelledby="conh">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2 id="conh">Hiring for GenAI, LLM or ML platform work? Let's talk.</h2>
+    <p class="sub">I am looking for AI/ML engineering roles where LLM systems have to be right, fast and auditable.</p>
+    <a class="mail" href="mailto:nikhileshcheruku3@gmail.com">nikhileshcheruku3@gmail.com<span aria-hidden="true">↗</span></a>
+    <div class="clinks">
+      <button class="pill" type="button" id="copy" data-copy="nikhileshcheruku3@gmail.com">Copy email</button>
+      <a class="pill" href="https://www.linkedin.com/in/nikhileshreddycheruku" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="pill" href="https://github.com/Nikhilesh190919" target="_blank" rel="noopener">GitHub</a>
+      <a class="pill" href="tel:+14109717593">+1 410-971-7593</a>
+      <a class="pill acc" href="assets/files/nikhilesh-reddy-resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Nikhilesh Reddy</span>
+    <span class="fnote">The map is a real projection and the search runs in your browser. Nothing on this page is generated.</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+<script src="assets/js/data.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

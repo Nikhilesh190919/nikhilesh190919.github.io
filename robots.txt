@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nikhilesh190919.github.io/sitemap.xml
